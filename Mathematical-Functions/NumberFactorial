@@ -1,0 +1,11 @@
+// Function to calculate factorial of a number
+function factorial(n) {
+     // Factorial not defined for negative numbers
+    if (n === 0 || n === 1) return 1;
+
+    // Recursive case: n! = n * (n-1)!
+    return n * factorial(n - 1);
+}
+
+
+console.log(factorial(5)); 
